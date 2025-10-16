@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Mi página sencilla</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<header class="site-header">
+			<div class="container">
+				<h1>Bienvenido a mi página</h1>
+				<p class="tagline">Un ejemplo simple en HTML y CSS</p>
+			</div>
+		</header>
+
+		<main class="container">
+			<section class="card">
+				<h2>Sobre este proyecto</h2>
+				<p>Este repositorio contiene un ejemplo mínimo de una página estática con HTML y CSS, y un archivo README con instrucciones.</p>
+				<a class="btn" href="#contacto">Contactar</a>
+			</section>
+
+			<section id="contacto" class="card">
+				<h2>Contacto</h2>
+				<p>Puedes usar este espacio para poner tu correo o redes sociales.</p>
+				<ul>
+					<li>Email: ejemplo@dominio.com</li>
+					<li>Twitter: @ejemplo</li>
+				</ul>
+			</section>
+		</main>
+
+		<footer class="site-footer">
+			<div class="container">
+				<p>&copy; <span id="year"></span> Mi página sencilla</p>
+			</div>
+		</footer>
+
+		<script>
+			// Coloca el año actual en el pie de página
+			document.getElementById('year').textContent = new Date().getFullYear();
+		</script>
+	</body>
+</html>
