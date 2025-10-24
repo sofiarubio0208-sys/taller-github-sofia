@@ -1,48 +1,84 @@
 /* Estilos básicos para la página */
 
 body {
-	font-family: Arial, sans-serif;
-	margin: 0;
-	padding: 0;
-	background-color: #f4f4f4;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  margin: 0;
+  padding: 0;
+  background-color: #bf52dd;
 }
 
 .container {
-	width: 80%;
-	margin: auto;
-	overflow: hidden;
+  width: 80%;
+  margin: auto;
+  overflow: hidden;
 }
 
 .site-header {
-	background: #35424a;
-	color: #ffffff;
-	padding: 20px 0;
+  background: #630b5b;
+  color: #ffffff;
+  padding: 20px 0;
 }
 
 .site-footer {
-	background: #35424a;
-	color: #ffffff;
-	text-align: center;
-	padding: 10px 0;
+  background: #630b5b;
+  color: #ffffff;
+  text-align: center;
+  padding: 10px 0;
 }
 
 .card {
-	background: #ffffff;
-	padding: 20px;
-	margin: 20px 0;
-	border-radius: 5px;
-	box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  background: #d9d9d9;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
 }
 
 .btn {
-	display: inline-block;
-	padding: 10px 15px;
-	background: #35424a;
-	color: #ffffff;
-	text-decoration: none;
-	border-radius: 5px;
+  display: inline-block;
+  padding: 10px 15px;
+  background: #35424a;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 5px;
 }
 
 .btn:hover {
-	background: #45a049;
+  background: #630b5b;
+}
+
+/* ===== NUEVOS ESTILOS PARA LA SECCIÓN DE GIT Y GITHUB ===== */
+
+#git-github {
+  background: #e6d7f3; /* un tono más claro para destacar */
+  border-left: 5px solid #630b5b; /* una barra lateral decorativa */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#git-github h2 {
+  color: #4b006e;
+  font-size: 1.6em;
+  margin-bottom: 10px;
+}
+
+#git-github p {
+  color: #333333;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+#git-github .btn {
+  background: #630b5b;
+  font-weight: bold;
+}
+
+#git-github .btn:hover {
+  background: #4b006e;
+  transform: scale(1.05);
+}
+
+/* Efecto hover sutil para la tarjeta */
+#git-github:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
 }
