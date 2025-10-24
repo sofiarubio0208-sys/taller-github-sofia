@@ -1,6 +1,7 @@
 # Mi Página Sencilla
 
 Este repositorio contiene un ejemplo mínimo de una página estática construida con HTML y CSS.
+Es parte de un taller de aprendizaje para el control de versiones y colaboracion de proyectos de software.
 
 ## Contenido
 
